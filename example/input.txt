@@ -1,0 +1,10 @@
+epsmol 2.0
+epssol 80.0
+concentration 100
+temperature 300
+pqr adp.pqr
+meshfile adp_1.0_1.0.off off
+logfile adp-output-150M.txt
+threads 8
+writeSurfacePotential adp.dat
+writeReactionField adp-reacPhi.txt
