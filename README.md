@@ -54,7 +54,7 @@ export LD_LIBRARY_PATH="$(dirname "$(locate libcilkrts.so.5 | grep intel64 | hea
 From the repository root:
 
 ```
-make clean
+mkdir build 
 make
 
 
