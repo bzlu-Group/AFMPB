@@ -1,4 +1,4 @@
-# AFMPB (`afmpb_reactionPhi` — Intel Cilk Plus Version)
+# AFMPB (Intel Cilk Plus Version)
 
 **AFMPB** (*Adaptive Fast Multipole Poisson–Boltzmann Solver*) solves the linearized Poisson–Boltzmann (PB) equation for biomolecular systems using a parallelized **boundary element method (BEM)** accelerated by the **adaptive fast multipole method (AFMM)**, as described by Zhang, Peng, Huang, Pitsianis, Sun, and Lu (*Computer Physics Communications*, 2015). This repository preserves the **Intel Cilk Plus (`icc` / `ifort` / `libcilkrts`) solver implementation** with atomic reaction field potential output (`Phi_RE`) and adopts the unified **Command-Line & Config Parameters** interface (`--input`, `--epsmol`, `--epssol`, `--concentration`, `--temperature`, `--pqr`, `--meshfile`, `--logfile`, `--threads`, `--writeSurfacePotential`, `--writeReactionField`).
 
